@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siva Sireesha Rachapothu | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        /* Header */
+
+        header {
+            background: #2447B2;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            color: #2447B2;
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .hero h3 {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 18px;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 25px;
+            background: #2447B2;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #122d84;
+        }
+
+        /* Sections */
+
+        section {
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #2447B2;
+            margin-bottom: 40px;
+            font-size: 35px;
+        }
+
+        /* Skills */
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            color: #2447B2;
+            margin-bottom: 10px;
+        }
+
+        /* Education */
+
+        .education {
+            text-align: center;
+            background: white;
+        }
+
+        .education p {
+            font-size: 20px;
+        }
+
+        /* Projects */
+
+        .projects {
+            background: #eef2ff;
+        }
+
+        .project-card {
+            background: white;
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Contact */
+
+        .contact {
+            text-align: center;
+            background: white;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #2447B2;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Sireesha Portfolio</div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="about">
+
+        <h2>Hello, I'm</h2>
+
+        <h1>Siva Sireesha Rachapothu</h1>
+
+        <h3>MERN Stack Developer</h3>
+
+        <p>
+            Passionate MERN Stack Developer with knowledge in
+            HTML, Data Structures, Java, Python, AI & ML,
+            Microsoft Excel, Word Documents and PowerPoint.
+            I enjoy building responsive websites and modern web applications.
+        </p>
+
+        <div class="buttons">
+
+            <a href="https://github.com/sireesharachapothu-bot" target="_blank" class="btn">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/siva-sireesha-rachapothu-7411a5326" target="_blank" class="btn">
+                LinkedIn
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Creating responsive web pages.</p>
+            </div>
+
+            <div class="card">
+                <h3>Java</h3>
+                <p>Object Oriented Programming.</p>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Programming and automation.</p>
+            </div>
+
+            <div class="card">
+                <h3>Data Structures</h3>
+                <p>Problem solving and algorithms.</p>
+            </div>
+
+            <div class="card">
+                <h3>AI & ML</h3>
+                <p>Basic Artificial Intelligence concepts.</p>
+            </div>
+
+            <div class="card">
+                <h3>MS Office</h3>
+                <p>Excel, Word and PowerPoint.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Education -->
+
+    <section class="education" id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <p><strong>GIET College</strong></p>
+        <p>B.Tech Student</p>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section class="projects" id="projects">
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-card">
+            <h3>MERN Stack Web Application</h3>
+            <p>
+                Developed a full-stack web application using MongoDB,
+                Express.js, React.js and Node.js.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                Created a responsive portfolio website using HTML and CSS.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>Name: Siva Sireesha Rachapothu</p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/siva-sireesha-rachapothu-7411a5326" target="_blank">
+                View Profile
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/sireesharachapothu-bot" target="_blank">
+                View Profile
+            </a>
+        </p>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 Siva Sireesha Rachapothu | MERN Stack Developer
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
